@@ -66,30 +66,30 @@ window.SITE = {
     }
   },
   "gold": {
-    "price": 337,
-    "change": "-1.2%",
+    "price": 339,
+    "change": "+0.6%",
     "karat": 21,
     "updated": {
-      "ar": "5:06 م",
-      "en": "5:06 PM"
+      "ar": "11:06 ص",
+      "en": "11:06 AM"
     },
     "detailsUrl": "https://goldprice.org/ar",
     "history": [
-      248,
       246,
       247,
       249,
       348,
       348,
       341,
-      337
+      337,
+      339
     ],
     "sync": true,
-    "histDay": "2026-12-22",
+    "histDay": "2026-12-23",
     "lastSync": {
-      "at": 1797952003138,
+      "at": 1798016774645,
       "src": "gold-api.com",
-      "oz": 11996.505851985594
+      "oz": 12037.713366391245
     }
   },
   "welcome": {
@@ -101,18 +101,6 @@ window.SITE = {
   },
   "mahrPromoImg": "assets/img/welcome.jpg",
   "categories": [
-    {
-      "key": "bars",
-      "ar": "سبائك",
-      "en": "Gold bars",
-      "icon": "bar",
-      "img": "assets/cats/u-iacl1i08s.png",
-      "show": "items",
-      "prefix": {
-        "ar": "سبيكة",
-        "en": "Bar"
-      }
-    },
     {
       "key": "set",
       "ar": "أطقم",
@@ -1281,12 +1269,11 @@ window.SITE = {
     ],
     "on": true,
     "_allIdx": 0,
-    "model": "assets/models/goldbar-apc52s2gh.glb",
+    "model": "assets/models/goldbar-1pjfkhw3j.glb",
     "d3": true
   },
   "d3o": {
-    "assets/models/goldbar-1pjfkhw3j.glb": 823112,
-    "assets/models/goldbar-apc52s2gh.glb": 823112
+    "assets/models/goldbar-1pjfkhw3j.glb": 823112
   },
   "ogPages": 1
 };
