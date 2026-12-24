@@ -66,30 +66,30 @@ window.SITE = {
     }
   },
   "gold": {
-    "price": 339,
-    "change": "+0.6%",
+    "price": 338,
+    "change": "-0.3%",
     "karat": 21,
     "updated": {
-      "ar": "11:06 ص",
-      "en": "11:06 AM"
+      "ar": "2:24 م",
+      "en": "2:24 PM"
     },
     "detailsUrl": "https://goldprice.org/ar",
     "history": [
-      246,
       247,
       249,
       348,
       348,
       341,
       337,
-      339
+      339,
+      338
     ],
     "sync": true,
-    "histDay": "2026-12-23",
+    "histDay": "2026-12-24",
     "lastSync": {
-      "at": 1798016774645,
+      "at": 1798115069053,
       "src": "gold-api.com",
-      "oz": 12037.713366391245
+      "oz": 12030.586947875436
     }
   },
   "welcome": {
@@ -1274,6 +1274,12 @@ window.SITE = {
   },
   "d3o": {
     "assets/models/goldbar-1pjfkhw3j.glb": 823112
+  },
+  "owner": {
+    "on": true,
+    "site": "sana-jewelry",
+    "url": "https://rzqhcqexeukcvutofpav.supabase.co",
+    "key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ6cWhjcWV4ZXVrY3Z1dG9mcGF2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTgwMTgwODAsImV4cCI6MjExMzU5NDA4MH0.LuESZ2XKkOQ75QPTv-5Wjx7oWvi3escnikA-u4CL6Xg"
   },
   "ogPages": 1
 };

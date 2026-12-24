@@ -31,7 +31,7 @@ const T = {
   cardS:'راجعي اختياراتك قبل مشاركتها مع صاحب المحل', myPicks:'اختيارات مهري', budgetSel:'الميزانية المحددة', finalTotal:'الإجمالي النهائي',
   disc:'معاينة تجريبية · الأسعار والأوزان للتوضيح', shareWa:'أرسلي طلبك لصاحب المحل', saveImg:'حفظ البطاقة كصورة', cardNote:'احفظي بطاقة المهر كصورة، ثم أرفقيها في محادثة المحل.',
   empty:'لم تختاري قطعاً بعد', copied:'تم النسخ', saved:'تم حفظ صورة البطاقة', inq:'مرحباً، أرغب بالاستفسار عن:', wedMsg:'مرحباً، أرغب بالاستفسار عن هذا المهر (صورة رقم',
-  soon:'سيتم إضافة موديلات هذا القسم قريباً', rev:'تقييم', mahrMsg:'مرحباً، هذه بطاقة مهري من موقع', noBudget:'اختاري الميزانية أولاً', back:'رجوع', none:'بدون', allPieces:'كل القطع', clearFilter:'مسح الفلتر', noFit:'لا يوجد بديل أخف من هذا الصنف ضمن ميزانيتك. عدّلي الميزانية أو أزيلي قطعة أخرى.' },
+  soon:'سيتم إضافة موديلات هذا القسم قريباً', rev:'تقييم', mahrMsg:'مرحباً، هذه بطاقة مهري من موقع', noBudget:'اختاري الميزانية أولاً', back:'رجوع', home:'الرئيسية', none:'بدون', allPieces:'كل القطع', clearFilter:'مسح الفلتر', noFit:'لا يوجد بديل أخف من هذا الصنف ضمن ميزانيتك. عدّلي الميزانية أو أزيلي قطعة أخرى.' },
  en: { search:'Search', heroT:'Details of Beauty', heroS:'Discover our gold jewelry collection', heroB:'Explore models', wd:'Working Days', wh:'Working Hours',
   cats:'Luxury Jewelry Collections', clear:'Clear', gi:'Gold Price Today', g7:'Last 7 days', today:'Today', hi:'High', lo:'Low', upd:'Last update:', det:'Price details', mahrT:'Build Your Mahr', mahrS:'Choose within your budget',
   start:'Start now', wed:'Latest Brides’ Mahr', welT:'Build your mahr at your pace', welS:'Pick your pieces within your budget and send them to us', later:'Later',
@@ -49,7 +49,7 @@ const T = {
   cardS:'Review your choices before sharing them with the shop', myPicks:'My Mahr Choices', budgetSel:'Selected budget', finalTotal:'Final total',
   disc:'Preview only · prices and weights are indicative', shareWa:'Send your request to the shop', saveImg:'Save card as image', cardNote:'Save the mahr card as an image, then attach it in the shop chat.',
   empty:'No pieces selected yet', copied:'Copied', saved:'Card image saved', inq:'Hello, I’d like to ask about:', wedMsg:'Hello, I’d like to ask about this mahr (photo no.',
-  soon:'Models for this section are coming soon', rev:'reviews', mahrMsg:'Hello, this is my mahr card from', noBudget:'Choose a budget first', back:'Back', none:'None', allPieces:'All pieces', clearFilter:'Clear filter', noFit:'No lighter option in this type fits your budget. Adjust the budget or remove another piece.' }
+  soon:'Models for this section are coming soon', rev:'reviews', mahrMsg:'Hello, this is my mahr card from', noBudget:'Choose a budget first', back:'Back', home:'Home', none:'None', allPieces:'All pieces', clearFilter:'Clear filter', noFit:'No lighter option in this type fits your budget. Adjust the budget or remove another piece.' }
 };
 Object.assign(T.ar, {"pkgT":"محتويات البكج","pkgS":"اختاري ما تريدينه، والسعر يتحدث فوراً","of":"من","itemsN":"عناصر مختارة","base":"العلبة والتغليف","must":"أساسي","total":"الإجمالي","orderPkg":"طلب بكج","without":"بدون","cardT":"اختاري تصميم البطاقة","cardS":"مرّري بين التصاميم واختاري واحداً أو أكثر للطباعة","pickD":"اختاري هذا التصميم للطباعة","pickedD":"مختار للطباعة","dsgN":"التصميم رقم","needD":"اختاري التصميم الذي تريدين طباعته أولاً","qty":"العدد","each":"للقطعة","cText":"النص على البطاقة","cTextPh":"الأسماء، التاريخ، العبارة…","cNote":"تعديل تطلبينه على التصميم (اختياري)","cNoteS":"التعديل المطلوب","cNotePh":"مثال: تغيير اللون للوردي، تكبير الخط…","orderCard":"طلب بطاقة","pkgCnt":"عناصر","photoT":"اختاري الصورة التي تُرسل","photoS":"لكل صورة رقم، ويمكنك اختيار أكثر من صورة؛ المختارة تصل مع طلبك أو مشاركتك","pickP":"اختاري هذه الصورة","pickedP":"مختارة","photoN":"الصورة رقم","gSum":"مجموع الجرامات","silver":"فضة","pickWp":"اختاري الوزن","pickedDs":"التصاميم المختارة","pickedPs":"الصور المختارة","baseImg":"أساسية في الهدية","baseP":"الأساسي","cPhoto":"إن كانت البطاقة بصور وتريدين وضع صورك أنتِ، أرسليها لنا على واتساب بعد تأكيد الاتفاق على الطلب.","cPhotoS":"بطاقة بصور: سأرسل صوري على واتساب بعد الاتفاق","saveGift":"حفظ بطاقة الهدية كصورة","giftCardNote":"بطاقة الهدية فيها اختياراتك فقط. على الجوال تُرسل كصورة مباشرة، ومن الكمبيوتر احفظيها ثم أرفقيها في واتساب.","chosenT":"اختياراتي","cardFoot":"للطلب تواصلي معنا على واتساب"}); Object.assign(T.en, {"pkgT":"Package contents","pkgS":"Choose what you want; the price updates instantly","of":"of","itemsN":"items chosen","base":"Box & wrapping","must":"Included","total":"Total","orderPkg":"Package order","without":"Without","cardT":"Choose the card design","cardS":"Swipe through the designs and choose one or more to print","pickD":"Choose this design to print","pickedD":"Chosen to print","dsgN":"Design no.","needD":"Choose the design to print first","qty":"Quantity","each":"each","cText":"Text on the card","cTextPh":"Names, date, wording…","cNote":"Changes to the design (optional)","cNoteS":"Requested changes","cNotePh":"e.g. make it pink, bigger font…","orderCard":"Card order","pkgCnt":"items","photoT":"Choose the photo to send","photoS":"Each photo is numbered; choose one or more to send with your order or share","pickP":"Choose this photo","pickedP":"Chosen","photoN":"Photo no.","gSum":"Total grams","silver":"Silver","pickWp":"Choose the weight","pickedDs":"Chosen designs","pickedPs":"Chosen photos","baseImg":"Included in the gift","baseP":"Base","cPhoto":"If the card has photos and you want your own, send them to us on WhatsApp after we confirm the order.","cPhotoS":"Photo card: I’ll send my photos on WhatsApp after we agree","saveGift":"Save the gift card as an image","giftCardNote":"The gift card shows only your choices. On a phone it is sent as an image; on a computer save it and attach it in WhatsApp.","chosenT":"My choices","cardFoot":"To order, message us on WhatsApp"});
 Object.assign(T.ar, { gType: 'النوع', kr2: 'عيار', stones: 'أحجار', allT: 'الكل', giftNote: 'كل الهدايا يمكن طلبها وحدها، دون شراء ذهب' }); Object.assign(T.en, { gType: 'Type', kr2: 'Karat', stones: 'Stones', allT: 'All', giftNote: 'Every gift can be ordered on its own, without buying gold' });
@@ -86,6 +86,7 @@ const IC = {
  sort:'<path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/>', down:'<path d="M6 9l6 6 6-6"/>',
  expand:'<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>'
 };
+IC.home = '<path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h4.5v-5.5h4V20h4.5V9.5"/>';
 Object.assign(IC, {
  ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor"/>',
  tt:'<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5M14 3c.4 2.6 2.2 4.4 5 4.6"/>',
@@ -142,7 +143,13 @@ const waLink = txt => `https://wa.me/${waNum}?text=${encodeURIComponent(txt)}`;
    حيث لا يمكن مشاركة الصور (الكمبيوتر): تُحفظ البطاقة على الجهاز وتُفتح محادثة المحل بالرسالة لإرفاقها. رابط واتساب وحده لا يحمل صوراً. */
 const canFiles = fl => { try { return !!(window.isSecureContext && location.protocol !== 'file:' && typeof navigator.share === 'function' && navigator.canShare && navigator.canShare({ files: fl })) } catch (e) { return false } };
 const filesOK = () => canFiles([new File(['x'], 'card.png', { type: 'image/png' })]);
+/* v47: منطقة الزبون مع الطلب (من إعدادات لوحة المالك). أول طلب يسأل، ثم تُحفظ على الجهاز */
+const areaGate = again => { try { return !!(window.__ownArea && window.__ownArea.gate(again)) } catch (e) { return false } };
+const areaLine = () => { try { return (window.__ownArea && window.__ownArea.line()) || '' } catch (e) { return '' } };
+const withArea = txt => { const l = areaLine(); return l && !String(txt).includes(l) ? txt + '\n' + l : txt };
 async function sendShop(text, files, pre) {
+  text = withArea(text);
+  { const c = window.__ownCur || {}; own('order', c.id || null, c.name || null, c.x); if (c.x) delete c.x }
   files = (files || []).filter(Boolean);
   if (files.length && !pre && canFiles(files)) {
     toast(t('pickShop')); try { await navigator.share({ files, text }); return 'share' } catch (e) { if (e && e.name === 'AbortError') return 'abort' } }
@@ -322,6 +329,7 @@ rail.addEventListener('scroll', () => requestAnimationFrame(setDot), { passive: 
 
 /* ===== السبائك: جدول الأوزان والعيار والسعر، وإرسال الاختيار للمحل ببطاقة (يُفعَّل من الاستوديو) ===== */
 Object.assign(T.ar, { barsT: 'اختاري سبيكتك', barsS: 'حدّدي العيار والوزن ليظهر السعر', barsW: 'الوزن', barsG: 'سعر الغرام', barsP: 'السعر', barsQ: 'العدد', barsAsk: 'السعر عند الطلب', barsSend: 'أرسلي اختيارك للمحل', barsOrder: 'طلب سبيكة ذهب', barsBar: 'سبيكة', barsAt: 'السعر بتاريخ', barsAtT: 'الساعة', barsNote: 'يُثبَّت السعر عند تأكيد المحل.', barsNoteAsk: 'يرسل لك المحل السعر عند الطلب.', barsLive: 'حسب سعر الذهب اليوم', barsMsg: 'السلام عليكم، أرغب بطلب سبيكة ذهب:', barsGram: 'غ', barsTot: 'الإجمالي', bars360: 'حرّكي السبيكة بإصبعك' });
+Object.assign(T.ar, { barsItem: 'المنتج' }); Object.assign(T.en, { barsItem: 'Product' });
 Object.assign(T.en, { barsT: 'Choose your gold bar', barsS: 'Pick the karat and weight to see the price', barsW: 'Weight', barsG: 'Gram price', barsP: 'Price', barsQ: 'Qty', barsAsk: 'Price on request', barsSend: 'Send your choice to the shop', barsOrder: 'Gold bar order', barsBar: 'Bar', barsAt: 'Price on', barsAtT: 'at', barsNote: 'The price is fixed when the shop confirms.', barsNoteAsk: 'The shop will send you the price.', barsLive: 'Based on today’s gold price', barsMsg: 'Hello, I would like to order a gold bar:', barsGram: 'g', barsTot: 'Total', bars360: 'Drag to rotate' });
 var BST = null;
 function barsCfg() { const B = S.bars; return B && B.on ? B : null }
@@ -330,11 +338,31 @@ function barsRows() { const B = barsCfg(); return ((B && B.rows) || []).filter(r
 function barsKarats() { const B = barsCfg(), k = ((B && B.karats) || [24]).map(Number).filter(x => x > 0); return k.length ? k : [24] }
 function barsGram(k) { const B = barsCfg() || {}, own = +((B.gram || {})['k' + k]); let g = B.src === 'own' && own > 0 ? own : (+S.gold.price || 0) * k / (+S.gold.karat || 21); g += +B.fee || 0; return g }
 function barsRound(v) { const r = +((barsCfg() || {}).round) || 1; return Math.round(v / r) * r }
-function barsPrice(k, w, n) { return barsRound(barsGram(k) * w) * (n || 1) }
-function barsWL(r) { const l = nm(r.label || {}); return fmt(r.w) + ' ' + t('barsGram') + (l ? ' · ' + l : '') }
-function barsImg(r) { const B = barsCfg() || {}; return (r && r.img) || B.img || 'assets/img/bar.jpg' }
+function barsFixed(r) { return r && +r.price > 0 ? +r.price : 0 }
+function barsPrice(k, w, n, r) { if (barsFixed(r)) return barsFixed(r) * (n || 1); return barsRound(barsGram(k) * w + (+((r || {}).add) || 0)) * (n || 1) }
+function barsAllFixed() { const rs = barsRows(); return rs.length > 0 && rs.every(barsFixed) }
+function barsWL(r) { const n = barsName(r); if (n) return n + ' · ' + fmtW(r.w) + ' ' + t('barsGram'); const l = nm(r.label || {}); return fmtW(r.w) + ' ' + t('barsGram') + (l ? ' · ' + l : '') }
+function barsImg(r) { const B = barsCfg() || {}, im = ((r && r.imgs) || []).filter(Boolean); return im[0] || (r && r.img) || B.img || 'assets/img/bar.jpg' }
 function barsWhen() { const d = new Date(), hh = d.getHours(), mm = String(d.getMinutes()).padStart(2, '0'); return { date: `${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}`, time: lang === 'ar' ? `${hh % 12 || 12}:${mm} ${hh < 12 ? 'ص' : 'م'}` : `${hh % 12 || 12}:${mm} ${hh < 12 ? 'AM' : 'PM'}` } }
 function bars3d() { const B = barsCfg(); return !!(B && B.model && B.d3 !== false) }
+/* v45: منتج لكل وزن (اسم، صور، 360°، مبلغ إضافي) + إحصائيات المالك */
+window.__ownHooks = 1;
+const own = (k, id, name, x) => { try { window.__own && window.__own(k, id, name, x) } catch (e) { } };
+const fmtW = n => Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 });
+function barsName(r) { return r ? nm(r.name || {}) : '' }
+function barsId(r) { return r ? String(r.id || r.w) : '' }
+function barsKeyOf(r) { return 'bar:' + barsId(r) }
+function barsImgs(r) { const a = ((r && r.imgs) || []).filter(Boolean); return a.length ? a : [barsImg(r)] }
+function barsModel(r) { const B = barsCfg(); if (r && r.model && r.d3 !== false) return r.model; return bars3d() ? B.model : '' }
+function barsCur(r) { const id = barsKeyOf(r), n = barsWL(r); window.__ownCur = { id, name: n }; return { id, n } }
+function barsLink(r) { const pu = pageUrl(); return pu ? pu + '#b=' + encodeURIComponent(barsId(r)) : '' }
+let BSL = 0;
+function barsTop(md, img, pics, NS, md2) {
+  const mvOf = (src, ph) => `<model-viewer src="${esc(src)}" poster="${esc(drv(img))}" alt="${esc(t('barsBar'))}" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="800" rotation-per-second="24deg" interaction-prompt="none" shadow-intensity="1.1" shadow-softness="0.9" exposure="1.15" environment-image="neutral" camera-orbit="-25deg 72deg 125%" min-camera-orbit="auto 15deg 50%" max-camera-orbit="auto 165deg 200%" field-of-view="30deg" loading="eager" reveal="auto"></model-viewer><span class="d3h">360° · ${t('bars360')}</span>`, mv = md ? mvOf(md) : '';
+  if (NS <= 1) return md ? mv : pic(img, 'bar');
+  return `<div class="btrack">${md ? `<div class="bsl s3d">${mv}</div>` : ''}${md2 ? `<div class="bsl s3d">${mvOf(md2, 1)}</div>` : ''}${pics.map(s => `<div class="bsl">${pic(s, 'bar')}</div>`).join('')}</div><button type="button" class="arr prev" data-bsn="-1" aria-label="prev">${ic('chev')}</button><button type="button" class="arr next" data-bsn="1" aria-label="next">${ic('chev')}</button><div class="bgd">${Array(NS).fill(0).map((x, k) => `<i class="${k ? '' : 'on'}" data-bs="${k}"></i>`).join('')}</div>`;
+}
+function barsSlide(k) { const d = $('#bars .btop.deck'); if (!d) return; const n = +d.dataset.n || 1; BSL = (k % n + n) % n; const tr = d.querySelector('.btrack'); tr.style.transform = `translateX(${(getComputedStyle(tr).direction === 'rtl' ? 1 : -1) * BSL * 100}%)`; d.querySelectorAll('.bgd i').forEach((x, j) => x.classList.toggle('on', j === BSL)); d.classList.toggle('on3d', !!d.querySelector('.s3d') && BSL === 0) }
 function barsRender() {
   const box = $('#bars'); if (!box) return; const B = barsCfg(), K = barsKey();
   if (!B || curCat !== K) { box.hidden = true; box.innerHTML = ''; box.dataset.sig = ''; rail.hidden = false; $('#dots').hidden = false; return }
@@ -344,29 +372,30 @@ function barsRender() {
   /* السبائك بلا منتجات: يظهر القسم وحده بلا شريط فارغ */
   const hasIt = catList(K).length || S.looks.some(l => (l.cats || []).includes(K));
   rail.hidden = !hasIt; $('#dots').hidden = !hasIt;
-  const r = rows[BST.i], g = Math.round(barsGram(BST.k)), m3 = bars3d(), img = barsImg(r);
+  const r = rows[BST.i], g = Math.round(barsGram(BST.k)), md = barsModel(r), m3 = !!md, img = barsImg(r), ims = barsImgs(r), pics = m3 ? ((r && r.imgs) || []).filter(Boolean) : ims, md2 = m3 && r && r.model2 && r.d3 !== false ? r.model2 : '', NS = (m3 ? 1 : 0) + (md2 ? 1 : 0) + pics.length;
   box.hidden = false;
   /* الجزء العلوي (السبيكة 360° أو صورتها، والعنوان) يُرسم مرة واحدة كي لا يُعاد تحميل المجسّم مع كل اختيار */
-  const sig = [m3 ? B.model : '', img, nm(B.title), nm(B.sub), lang].join('|');
+  const sig = [md, md2, pics.join(','), img, nm(B.title), nm(B.sub), lang].join('|');
   if (box.dataset.sig !== sig) {
     if (m3) d3Lib();
     box.dataset.sig = sig;
-    box.innerHTML = `<div class="bw"><div class="btop ${m3 ? 'is3d' : ''}">${m3 ? `<model-viewer src="${esc(B.model)}" poster="${esc(drv(img))}" alt="${esc(t('barsBar'))}" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="800" rotation-per-second="24deg" interaction-prompt="none" shadow-intensity="1.1" shadow-softness="0.9" exposure="1.15" environment-image="neutral" camera-orbit="-25deg 72deg 125%" min-camera-orbit="auto 15deg 50%" max-camera-orbit="auto 165deg 200%" field-of-view="30deg" loading="eager" reveal="auto"></model-viewer><span class="d3h">360° · ${t('bars360')}</span>` : pic(img, 'bar')}</div>
+    box.innerHTML = `<div class="bw"><div class="btop ${m3 ? 'is3d' : ''} ${NS > 1 ? 'deck' : ''}" data-n="${NS}">${barsTop(md, img, pics, NS, md2)}</div>
       <div class="bhd"><b>${esc(nm(B.title) || t('barsT'))}</b><small>${esc(nm(B.sub) || t('barsS'))}</small></div><div class="bdyn"></div></div>`;
   }
-  const mv = box.querySelector('.btop model-viewer'); if (mv && !mv.__gl) { mv.__gl = 1; mv.addEventListener('load', () => { try { mv.model.materials.forEach(m => { const p = m.pbrMetallicRoughness; if (!p.baseColorTexture.texture && !p.metallicRoughnessTexture.texture && p.roughnessFactor >= .99) { p.setRoughnessFactor(.32); p.setMetallicFactor(1) } }) } catch (e) {} }) }
+  box.querySelectorAll('.btop model-viewer').forEach(mv => { if (mv.__gl) return; mv.__gl = 1; mv.addEventListener('pointerdown', () => { const r0 = barsRows()[BST.i]; if (r0) { const c = barsCur(r0); own('view', c.id, c.n) } }); mv.addEventListener('load', () => { try { mv.model.materials.forEach(m => { const p = m.pbrMetallicRoughness; if (!p.baseColorTexture.texture && !p.metallicRoughnessTexture.texture && p.roughnessFactor >= .99) { p.setRoughnessFactor(.32); p.setMetallicFactor(1) } }) } catch (e) {} }) })
   $('#bars .bdyn').innerHTML = `
-    <div class="blab"><span>${t('karatGold')}</span>${ask ? '' : `<em>${t('barsG')} <b>₪${fmt(g)}</b></em>`}</div>
+    <div class="blab"><span>${t('karatGold')}</span>${ask || barsAllFixed() ? '' : `<em>${t('barsG')} <b>₪${fmt(g)}</b></em>`}</div>
     <div class="bks">${ks.map(k => `<button type="button" class="${k === BST.k ? 'on' : ''}" data-bk="${k}">${k}</button>`).join('')}</div>
     <div class="blab"><span>${t('barsW')}</span></div>
-    <div class="bwts ${ask ? 'ask' : ''}">${rows.map((x, k) => `<button type="button" class="${k === BST.i ? 'on' : ''}" data-bi="${k}"><b>${fmt(x.w)} ${t('barsGram')}</b>${nm(x.label || {}) ? `<i>${esc(nm(x.label))}</i>` : ''}${ask ? '' : `<small>₪${fmt(barsPrice(BST.k, x.w))}</small>`}</button>`).join('')}</div>
-    ${r ? `<div class="bsum"><div class="bsi"><b>${t('barsBar')} ${esc(barsWL(r))} · ${t('karatGold')} ${BST.k}</b><small>${ask ? t('barsNoteAsk') : (S.gold.sync || B.src !== 'own' ? t('barsLive') + ' · ' : '') + t('barsNote')}</small></div>
+    <div class="bwts ${ask ? 'ask' : ''}">${rows.map((x, k) => `<button type="button" class="${k === BST.i ? 'on' : ''}" data-bi="${k}"><b>${fmtW(x.w)} ${t('barsGram')}</b>${nm(x.label || {}) ? `<i>${esc(nm(x.label))}</i>` : ''}${ask ? '' : `<small>₪${fmt(barsPrice(BST.k, x.w, 1, x))}</small>`}</button>`).join('')}</div>
+    ${r ? `<div class="bsum"><div class="bsi"><b>${barsName(r) ? '' : t('barsBar') + ' '}${esc(barsWL(r))} · ${t('karatGold')} ${BST.k}</b><small>${ask ? t('barsNoteAsk') : (B.src !== 'own' && !barsFixed(r) ? t('barsLive') + ' · ' : '') + t('barsNote')}</small></div>
       <div class="bq"><button type="button" data-bq="1" aria-label="+">+</button><b>${BST.n}</b><button type="button" data-bq="-1" aria-label="-">−</button></div>
-      <div class="bpr">${ask ? `<b class="ask">${t('barsAsk')}</b>` : `<small>${t('barsTot')}</small><b>₪${fmt(barsPrice(BST.k, r.w, BST.n))}</b>`}</div></div>
-    <button type="button" class="bsend" id="bsend">${ic('wa')}<span>${t('barsSend')}</span></button>` : ''}`;
+      <div class="bpr">${ask ? `<b class="ask">${t('barsAsk')}</b>` : `<small>${t('barsTot')}</small><b>₪${fmt(barsPrice(BST.k, r.w, BST.n, r))}</b>`}</div></div>
+    <div class="bacts"><button type="button" class="bsend" id="bsend">${ic('wa')}<span>${t('barsSend')}</span></button>${B.share ? `<button type="button" class="bshare" id="bshare" aria-label="${t('share')}">${ic('share')}</button>` : ''}</div>` : ''}`;
+  const dk = box.querySelector('.btop.deck'); if (dk && !dk.__s) { dk.__s = 1; BSL = 0; let x0 = null; dk.addEventListener('pointerdown', e => { if (e.target.closest('model-viewer,.arr,.bgd')) return; x0 = e.clientX }); dk.addEventListener('pointerup', e => { if (x0 == null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 40) barsSlide(BSL + ((dx < 0) !== (getComputedStyle(dk).direction === 'rtl') ? 1 : -1)) }) }
 }
-function barsText(r, when) { const B = barsCfg(), ask = !!B.ask, L = [t('barsMsg'), '', `• ${t('barsBar')}: ${barsWL(r)}`, `• ${t('karatGold')}: ${BST.k}`, `• ${t('barsQ')}: ${BST.n}`];
-  if (!ask) L.push(`• ${t('barsG')}: ${fmt(Math.round(barsGram(BST.k)))} ₪`, `• ${t('barsTot')}: ${fmt(barsPrice(BST.k, r.w, BST.n))} ₪`, '', `${t('barsAt')} ${when.date} ${t('barsAtT')} ${when.time}`); else L.push(`• ${t('barsAsk')}`);
+function barsText(r, when) { const B = barsCfg(), ask = !!B.ask, L = [t('barsMsg'), '', `• ${barsName(r) ? t('barsItem') : t('barsBar')}: ${barsWL(r)}`, `• ${t('karatGold')}: ${BST.k}`, `• ${t('barsQ')}: ${BST.n}`];
+  if (!ask) L.push(...(barsFixed(r) ? [] : [`• ${t('barsG')}: ${fmt(Math.round(barsGram(BST.k)))} ₪`]), `• ${t('barsTot')}: ${fmt(barsPrice(BST.k, r.w, BST.n, r))} ₪`, '', `${t('barsAt')} ${when.date} ${t('barsAtT')} ${when.time}`); else L.push(`• ${t('barsAsk')}`);
   return L.join('\n') }
 async function barsCard(r, when) {
   try { await document.fonts.ready } catch (e) {}
@@ -380,20 +409,20 @@ async function barsCard(r, when) {
   x.direction = rtl ? 'rtl' : 'ltr'; x.textAlign = 'center';
   if (logo) { x.save(); x.beginPath(); x.arc(W / 2, 130, 72, 0, 7); x.clip(); x.drawImage(logo, W / 2 - 72, 58, 144, 144); x.restore(); x.beginPath(); x.arc(W / 2, 130, 74, 0, 7); x.strokeStyle = C.gold; x.lineWidth = 3; x.stroke() }
   x.fillStyle = C.mut; x.font = '700 30px Cairo, sans-serif'; x.fillText(nm(S.brand), W / 2, 240);
-  x.fillStyle = C.ink; x.font = '800 50px Cairo, sans-serif'; x.fillText(t('barsOrder'), W / 2, 298);
+  x.fillStyle = C.ink; x.font = '800 50px Cairo, sans-serif'; x.fillText(barsName(r) ? (lang === 'ar' ? 'طلب ' : 'Order: ') + barsName(r) : t('barsOrder'), W / 2, 298, W - 2 * P - 40);
   let y = 330;
-  if (ph) { const X = P + 15, w2 = W - 2 * P - 30, h = phH - 30; x.save(); rr(X, y, w2, h, 34); x.clip(); x.fillStyle = C.bg; x.fillRect(X, y, w2, h); const sc = Math.max(w2 / ph.width, h / ph.height); x.drawImage(ph, X + w2 / 2 - ph.width * sc / 2, y + h / 2 - ph.height * sc / 2, ph.width * sc, ph.height * sc); x.restore(); y += phH }
-  const cells = [[t('barsW'), fmt(r.w) + ' ' + t('barsGram')], [t('karatGold'), String(BST.k)], [t('barsQ'), String(BST.n)]];
+  if (ph) { const X = P + 15, w2 = W - 2 * P - 30, h = phH - 30; x.save(); rr(X, y, w2, h, 34); x.clip(); x.fillStyle = C.bg; x.fillRect(X, y, w2, h); const sc = (barsName(r) ? Math.min : Math.max)(w2 / ph.width, h / ph.height); x.drawImage(ph, X + w2 / 2 - ph.width * sc / 2, y + h / 2 - ph.height * sc / 2, ph.width * sc, ph.height * sc); x.restore(); y += phH }
+  const cells = [[t('barsW'), fmtW(r.w) + ' ' + t('barsGram')], [t('karatGold'), String(BST.k)], [t('barsQ'), String(BST.n)]];
   const cw = (W - 2 * P - 30) / cells.length, bh = 150; rr(P + 15, y, W - 2 * P - 30, bh, 30); x.strokeStyle = C.line; x.lineWidth = 3; x.stroke();
   cells.forEach(([a, b], k) => { const cx = rtl ? W - P - 15 - cw * (k + .5) : P + 15 + cw * (k + .5); x.fillStyle = C.mut; x.font = '700 28px Cairo, sans-serif'; x.fillText(a, cx, y + 52, cw - 20); x.fillStyle = C.ink; x.font = '800 44px Cairo, sans-serif'; x.fillText(b, cx, y + 112, cw - 20);
     if (k) { const lx = rtl ? W - P - 15 - cw * k : P + 15 + cw * k; x.strokeStyle = C.line; x.lineWidth = 2; x.beginPath(); x.moveTo(lx, y + 25); x.lineTo(lx, y + bh - 25); x.stroke() } });
   y += bh + 30;
   rr(P + 15, y, W - 2 * P - 30, 150, 34); x.fillStyle = C.bg; x.fill();
   if (ask) { x.fillStyle = C.gold2 || C.gold; x.font = '800 56px Cairo, sans-serif'; x.fillText(t('barsAsk'), W / 2, y + 95) }
-  else { x.fillStyle = C.mut; x.font = '700 28px Cairo, sans-serif'; x.fillText(t('barsTot'), W / 2, y + 48); x.fillStyle = C.gold2 || C.gold; x.font = '800 62px Cairo, sans-serif'; x.direction = 'ltr'; x.fillText('₪ ' + fmt(barsPrice(BST.k, r.w, BST.n)), W / 2, y + 120); x.direction = rtl ? 'rtl' : 'ltr' }
+  else { x.fillStyle = C.mut; x.font = '700 28px Cairo, sans-serif'; x.fillText(t('barsTot'), W / 2, y + 48); x.fillStyle = C.gold2 || C.gold; x.font = '800 62px Cairo, sans-serif'; x.direction = 'ltr'; x.fillText('₪ ' + fmt(barsPrice(BST.k, r.w, BST.n, r)), W / 2, y + 120); x.direction = rtl ? 'rtl' : 'ltr' }
   y += 180;
   x.fillStyle = C.mut; x.font = '700 28px Cairo, sans-serif';
-  x.fillText(ask ? t('barsNoteAsk') : `${t('barsG')} ${BST.k}: ${fmt(Math.round(barsGram(BST.k)))} ₪ · ${t('barsAt')} ${when.date} ${t('barsAtT')} ${when.time}`, W / 2, y + 20, W - 2 * P - 40);
+  x.fillText((areaLine() ? areaLine() + ' · ' : '') + (ask ? t('barsNoteAsk') : `${barsFixed(r) ? '' : t('barsG') + ' ' + BST.k + ': ' + fmt(Math.round(barsGram(BST.k))) + ' ₪ · '}${t('barsAt')} ${when.date} ${t('barsAtT')} ${when.time}`), W / 2, y + 20, W - 2 * P - 40);
   if (!ask) { x.font = '600 26px Cairo, sans-serif'; x.fillText(t('barsNote'), W / 2, y + 62, W - 2 * P - 40) }
   y += 100; rr(P + 15, y, W - 2 * P - 30, 100, 50); x.fillStyle = gg; x.fill(); x.fillStyle = '#2b2219'; x.font = '800 38px Cairo, sans-serif';
   const num = (S.whatsappShow && S.whatsappShow[0]) || ''; x.fillText(t('pcOrder') + (num ? '  ·  \u200E' + num : ''), W / 2, y + 64, W - 2 * P - 80);
@@ -402,12 +431,15 @@ async function barsCard(r, when) {
 }
 document.addEventListener('click', async e => {
   const box = e.target.closest('#bars'); if (!box || !BST) return; const B = barsCfg(); if (!B) return;
-  const k = e.target.closest('[data-bk]'), i = e.target.closest('[data-bi]'), q = e.target.closest('[data-bq]'), s = e.target.closest('#bsend');
+  const k = e.target.closest('[data-bk]'), i = e.target.closest('[data-bi]'), q = e.target.closest('[data-bq]'), s = e.target.closest('#bsend'), sh = e.target.closest('#bshare'), gd = e.target.closest('[data-bs],[data-bsn]');
+  if (gd) { barsSlide(gd.dataset.bs != null ? +gd.dataset.bs : BSL + +gd.dataset.bsn); return }
   if (k) { BST.k = +k.dataset.bk; barsRender(); return }
-  if (i) { BST.i = +i.dataset.bi; barsRender(); return }
-  if (q) { BST.n = Math.max(1, Math.min(99, BST.n + +q.dataset.bq)); barsRender(); return }
-  if (s) { const r = barsRows()[BST.i]; if (!r) return; const when = barsWhen(), pre = filesOK() ? null : window.open('', '_blank'); toast(t('prepCard')); let f = null; try { f = await barsCard(r, when) } catch (x) {} await sendShop(barsText(r, when), [f], pre) }
+  if (i) { BST.i = +i.dataset.bi; barsRender(); const r = barsRows()[BST.i]; if (r) { const c = barsCur(r); own('view', c.id, c.n) } return }
+  if (q) { BST.n = Math.max(1, Math.min(99, BST.n + +q.dataset.bq)); barsRender(); const r = barsRows()[BST.i]; if (r) { const c = barsCur(r); own('view', c.id, c.n) } return }
+  if (sh) { const r = barsRows()[BST.i]; if (!r) return; const c = barsCur(r); own('view', c.id, c.n); Share.share({ title: c.n, img: drv(barsImg(r)), link: barsLink(r), text: c.n + ' — ' + nm(S.brand) }); return }
+  if (s) { if (areaGate(() => s.click())) return; const r = barsRows()[BST.i]; if (!r) return; const c = barsCur(r); own('view', c.id, c.n); window.__ownCur.x = { qty: BST.n, amount: B.ask ? 0 : barsPrice(BST.k, r.w, BST.n, r) }; const when = barsWhen(), pre = filesOK() ? null : window.open('', '_blank'); toast(t('prepCard')); let f = null; try { f = await barsCard(r, when) } catch (x) {} await sendShop(barsText(r, when), [f], pre) }
 });
+window.__yjBars = () => { try { barsRender() } catch (e) { } };
 window.__barsCard = async () => { const r = barsRows()[BST ? BST.i : 0]; if (!r) return null; return barsCard(r, barsWhen()) };
 
 
@@ -591,7 +623,7 @@ const Pop = (() => {
   function unfocus() { item = null; box.classList.remove('focusing'); focus.classList.remove('on'); thumbs() }
   /* فيديو المنتج: ملف مرفوع، أو رابط Drive (مشغّل Drive)، أو يوتيوب */
   function showItem(it) {
-    item = it; clearTimeout(timer);
+    item = it; clearTimeout(timer); window.__ownCur = { id: 'item:' + it.id, name: nm(it) }; own('view', 'item:' + it.id, nm(it));
     const imgs = it.imgs && it.imgs.length ? it.imgs : (look && look.img ? [look.img] : ['']);
     slide.innerHTML = imgs.map(s => `<div class="isl">${pic(s, itIc(it), frameCss(s))}</div>`).join('') + (it.video ? `<div class="isl vsl">${yVid(it.video)}</div>` : '');
     const sr = look || it; $('#istars').innerHTML = sr.stars ? $('#lstars').innerHTML && look ? $('#lstars').innerHTML : Array(5).fill(0).map((_, i) => `<span style="opacity:${i < sr.stars ? 1 : .35}">${ic('star')}</span>`).join('') + (sr.reviews ? `<small>(${sr.reviews} ${t('rev')})</small>` : '') : '';
@@ -618,8 +650,8 @@ const Pop = (() => {
   $('#fOpen').onclick = () => { if (item) showItem(item) };
   $('#fClose').onclick = unfocus;
   $('#lhots').addEventListener('click', e => { const b = e.target.closest('.hot'); if (b) focusOn(b.dataset.id) });
-  $('#ishare').onclick = () => { const it = item, im = firstImg(it) || (look && look.img); sharePc(it, { img: im }, (card, prev) => Share.share({ title: nm(it), img: prev, card, pc: 1, link: Share.linkFor('p', it.id) })) };
-  $('#iwa').onclick = e => { e.preventDefault(); const it = item, im = firstImg(it) || (look && look.img); sharePc(it, { img: im }, (card, prev) => Share.wa({ title: nm(it), img: prev, card, pc: 1, link: Share.linkFor('p', it.id), shopText: `${t('inq')} ${nm(it)} — ${noGold(it) ? nm(gtOf(it)) : G(it.weight) + ' — ' + t('karat') + ' ' + it.karat} — ${fmt(it.price)} ₪` })) };
+  $('#ishare').onclick = () => { if (item) window.__ownCur = { id: 'item:' + item.id, name: nm(item) }; const it = item, im = firstImg(it) || (look && look.img); sharePc(it, { img: im }, (card, prev) => Share.share({ title: nm(it), img: prev, card, pc: 1, link: Share.linkFor('p', it.id) })) };
+  $('#iwa').onclick = e => { e.preventDefault(); if (item) window.__ownCur = { id: 'item:' + item.id, name: nm(item) }; const it = item, im = firstImg(it) || (look && look.img); sharePc(it, { img: im }, (card, prev) => Share.wa({ title: nm(it), img: prev, card, pc: 1, link: Share.linkFor('p', it.id), shopText: `${t('inq')} ${nm(it)} — ${noGold(it) ? nm(gtOf(it)) : G(it.weight) + ' — ' + t('karat') + ' ' + it.karat} — ${fmt(it.price)} ₪` })) };
   function state() { const sh = $('#pop').classList.contains('show'); return sh ? { look: look && look.id, item: item && item.id, show: box.classList.contains('showItem'), focus: box.classList.contains('focusing'), j: idx() } : null }
   function restore(s, j) { if (!s) return; const l = s.look && S.looks.find(x => x.id === s.look), it = s.item && byId(s.item);
     if (l) { openLook(l); if (it && s.show) showItem(it); else if (it && s.focus) { const im = $('#lookImg'); const f = () => focusOn(it.id); im.complete ? f() : im.addEventListener('load', f, { once: true }) } }
@@ -649,6 +681,7 @@ const Share = (() => {
   const opt = (href, icon, label, cls = '') => `<a class="shopt ${cls}" href="${href}" target="_blank" rel="noopener">${ic(icon)}<span>${label}</span></a>`;
   /* مشاركة عامة: صورة + نص + رابط */
   async function share({ title, img, link, text: tx, card, pc }) {
+    { const c = window.__ownCur || {}; own('share', c.id || null, c.name || title || null) }
     const text = tx ? tx + (link ? '\n' + link : '') : msg(title, link);
     if (nativeOK()) {
       try {
@@ -671,7 +704,8 @@ const Share = (() => {
     sheet(t('waWho'), img, (card ? `<button type="button" class="shopt wa big" id="shShop">${ic('wa')}<span>${t('waShop')}</span></button>` : opt(shop, 'wa', t('waShop'), 'wa big')) + `<button type="button" class="shopt big" id="shFriend">${ic('share')}<span>${t('waFriend')}</span></button>` + (card ? `<button type="button" class="shopt big" id="shSave">${ic('down')}<span>${t(pc ? 'savePc' : 'saveGift')}</span></button>` : ''),
       card ? t(pc ? 'pcNote' : 'giftCardNote') : link ? t('waNote') : t('shNoteLocal')); $('#shImg').classList.toggle('gcard', !!card); if (card) $('#shSave').onclick = () => saveFileX(card);
     $('#shFriend').onclick = () => { closeOv('shs'); share({ title, img, link, text: friendText, card, pc }) };
-    if (card) $('#shShop').onclick = () => { closeOv('shs'); sendShop(shopTx, [card]) };
+    if (card) $('#shShop').onclick = () => { if (areaGate(() => $('#shShop') && $('#shShop').click())) return; closeOv('shs'); sendShop(shopTx, [card]) };
+    else { const a = $('#shBody .shopt.wa'); if (a) a.addEventListener('click', e => { if (areaGate(() => a.click())) { e.preventDefault(); return } a.href = waLink(withArea(shopTx)); const c = window.__ownCur || {}; own('order', c.id || null, c.name || title || null) }) }
   }
   return { share, wa, linkFor };
 })();
@@ -749,13 +783,15 @@ function wedGal(src) {
   g.querySelector('.wgar.n').onclick = () => to(cur + 1); g.querySelector('.wgar.p').onclick = () => to(cur - 1); act(0) }
 function openWed(i) { const src = S.weddings[i]; if (!src) return; const link = Share.linkFor('w', i);
   $('#lbImg').src = src; wedGal(src); $('#lbWa').href = waLink(`${t('wedMsg')} ${i + 1})\n${link || absImg(src)}`.trim());
-  $('#lbWa').onclick = e => { e.preventDefault(); Share.wa({ title: `${t('wed')} ${i + 1}`, img: src, link, shopText: `${t('wedMsg')} ${i + 1})` }) };
-  $('#lbShare').onclick = () => shareIt(`${t('wed')} ${i + 1}`, src, link); openOv('lb') }
+  $('#lbWa').onclick = e => { e.preventDefault(); window.__ownCur = { id: 'wed:' + i, name: `${t('wed')} ${i + 1}` }; Share.wa({ title: `${t('wed')} ${i + 1}`, img: src, link, shopText: `${t('wedMsg')} ${i + 1})` }) };
+  $('#lbShare').onclick = () => (window.__ownCur = { id: 'wed:' + i, name: `${t('wed')} ${i + 1}` }) && shareIt(`${t('wed')} ${i + 1}`, src, link); openOv('lb') }
 $('#wed').addEventListener('click', e => { const b = e.target.closest('button'); if (b) openWed(+b.dataset.w) });
 
 /* ===== روابط مباشرة: #p=قطعة  #l=إطلالة  #w=صورة من أمهر العرسان ===== */
 function route() {
   const h = new URLSearchParams(location.hash.slice(1));
+  if (h.get('b') && barsCfg()) { const rows = barsRows(), j = rows.findIndex(x => barsId(x) === h.get('b')); if (j >= 0) { stack.slice().reverse().forEach(id => closeOv(id)); curCat = barsKey(); BST = BST || { k: barsKarats()[0], i: j, n: 1 }; BST.i = j; renderCats(); renderRail(); const c = barsCur(rows[j]); own('view', c.id, c.n, { ref: 'link' }); setTimeout(() => { const b = $('#bars'); if (b) b.scrollIntoView({ behavior: 'smooth', block: 'start' }) }, 250) } return }
+  if (h.get('m') && S.mahr) { stack.slice().reverse().forEach(id => closeOv(id)); Mahr.open(); return }
   if (!h.get('p') && !h.get('l') && !h.has('w') && !h.get('c')) return;
   stack.slice().reverse().forEach(id => closeOv(id));
   if (h.get('p') && byId(h.get('p'))) Mahr.det(h.get('p'), 'browse', { k: h.get('k'), d: h.get('d'), w: h.get('w'), q: h.get('q') });
@@ -906,10 +942,14 @@ const Mahr = (() => {
     while (up) { up = false; for (const c of Object.keys(sel)) { const l = lists[c], i = l.findIndex(x => x.id === sel[c].id); if (i < l.length - 1) { const tryS = { ...sel, [c]: { id: l[i + 1].id } }; if (total(tryS) <= max) { sel[c] = tryS[c]; up = true } } } }
     st.sel = { ...sets, ...Object.fromEntries(Object.values(sel).map(s => [s.id, s])) };
   }
-  function open() { closeOv('welcome'); st.step = 1; render(); openOv('mahr'); $('#mfoot').classList.add('show'); $('#mahr').scrollTop = 0 }
+  function open() { closeOv('welcome'); st.step = 1; render(); openOv('mahr'); $('#mfoot').classList.add('show'); $('#mahr').scrollTop = 0; window.__ownCur = { id: 'mahr', name: t('mahrT') }; own('view', 'mahr', t('mahrT')) }
   function go(n) { st.step = Math.max(1, Math.min(4, n)); st.more = false; render(); $('#mahr').scrollTop = 0 }
   function back() { if (st.step > 1) go(st.step - 1); else closeOv('mahr') }
   $('#mBack').onclick = back;
+  /* v47: زر الرئيسية في كل شاشات «جهّزي مهرك» (وفي تفاصيل القطعة داخلها) */
+  { const hs = $('#mahr .shhead > :last-child'); const hb = `<button class="x mhome" type="button" data-home aria-label="${t('home')}" title="${t('home')}">${ic('home')}</button>`;
+    if (hs && !hs.matches('button')) hs.outerHTML = hb; const dh = $('#det .dhead .x'); if (dh) dh.insertAdjacentHTML('beforebegin', hb.replace('class="x mhome"', 'class="x mhome dhome"')) }
+  document.addEventListener('click', e => { if (!e.target.closest('[data-home]')) return; stack.slice().reverse().forEach(id => closeOv(id)); try { history.replaceState(null, '', location.pathname + location.search) } catch (x) { } scrollTo({ top: 0, behavior: 'smooth' }) });
 
   const head = (a, b) => `<h2 class="mt">${t(a)}</h2><p class="ms">${t(b)}</p>`;
   const totBlock = () => { const max = budgetMax(), tot = counted(), rem = max - tot, bad = rem < 0;
@@ -974,7 +1014,10 @@ const Mahr = (() => {
       f.innerHTML = `<div class="in"><div class="tot"><div><span>${t('catPrice')}</span><b>${fmt(cs)} ₪</b></div><div style="text-align:end"><span>${t('goldTotal')}</span><b>${fmt(total())} ₪</b></div></div><div class="bar ${budgetMax() && counted() > budgetMax() ? 'bad' : ''}"><i style="width:${budgetMax() ? Math.min(100, counted() / budgetMax() * 100) : 0}%"></i></div><button type="button" class="gbtn" data-next>${t('next')}</button></div>`;
     } else if (st.step === 4) {
       f.innerHTML = `<div class="in"><button type="button" class="gbtn" id="mwa">${ic('wa')}<span>${t('shareWa')}</span></button><button type="button" class="skip" id="msave">${t('saveImg')}</button></div>`;
-      $('#mwa').onclick = async () => { const pre = filesOK() ? null : window.open('', '_blank'); toast(t('prepCard')); let f = null; try { f = await saveImage(1) } catch (e) { } await sendShop(cardText(), [f], pre) };
+      $('#mwa').onclick = async () => { if (areaGate(() => $('#mwa') && $('#mwa').click())) return;
+        /* v49: كل قطعة في المهر تظهر باسمها في إحصائيات المنتجات، والطلب نفسه يُحسب مرة واحدة */
+        Object.values(st.sel).forEach(s0 => { const it0 = byId(s0.id); if (it0) own('order', 'item:' + it0.id, nm(it0), { ref: 'mahr-part', qty: 1, amount: priceOf(s0) }) });
+        window.__ownCur = { id: 'mahr', name: t('mahrT'), x: { amount: total() } }; const pre = filesOK() ? null : window.open('', '_blank'); toast(t('prepCard')); let f = null; try { f = await saveImage(1) } catch (e) { } await sendShop(cardText(), [f], pre) };
       $('#msave').onclick = saveImage;
     } else {
       f.innerHTML = `<div class="in"><button type="button" class="gbtn" data-next ${st.b === -1 ? 'disabled' : ''}>${t('next')}</button><button type="button" class="skip" data-next>${t('skip')}</button></div>`;
@@ -1040,7 +1083,7 @@ const Mahr = (() => {
   /* نافذة تفاصيل القطعة */
   const Det = (() => {
     let it = null, w = null, browse = false; const sl = $('#dslide');
-    function open(id, mode, o) { it = byId(id); browse = mode === 'browse'; $('#det').dataset.id = id; $('#det').dataset.mode = mode || ''; const s = browse ? null : st.sel[id]; w = s ? (s.w ?? null) : null; $('#det').classList.toggle('browse', browse); paint(); const di = it.imgs.length ? it.imgs : ['']; const hv = !!(it.video && !isPkg(it) && !phM()), d3 = has3d(it); if (d3) d3Lib(); sl.innerHTML = (d3 ? `<div class="d3s"><model-viewer src="${esc(it.model)}" alt="${esc(nm(it))}" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1200" rotation-per-second="26deg" interaction-prompt="none" shadow-intensity="1.2" shadow-softness="0.9" exposure="1.1" environment-image="neutral" camera-orbit="25deg 72deg 118%" min-camera-orbit="auto 15deg 45%" max-camera-orbit="auto 165deg 220%" field-of-view="30deg" loading="eager" reveal="auto"></model-viewer><span class="d3h">360° · ${lang === 'ar' ? 'حرّك القطعة بإصبعك' : 'Drag to rotate'}</span></div>` : '') + di.map(x => pic(x, itIc(it))).join('') + (hv ? `<div class="vsl">${yVid(it.video)}</div>` : ''); sl.scrollLeft = 0; const nd = di.length + (hv ? 1 : 0) + (d3 ? 1 : 0); $('#ddots').innerHTML = nd > 1 ? Array(nd).fill('<i></i>').join('') : ''; $('#wopts').classList.remove('show'); xOpen(it, o || {}); xPaint(); openOv('det'); sync(); xSync() }
+    function open(id, mode, o) { it = byId(id); browse = mode === 'browse'; if (it) { window.__ownCur = { id: 'item:' + it.id, name: nm(it) }; own('view', 'item:' + it.id, nm(it)) } $('#det').dataset.id = id; $('#det').dataset.mode = mode || ''; const s = browse ? null : st.sel[id]; w = s ? (s.w ?? null) : null; $('#det').classList.toggle('browse', browse); paint(); const di = it.imgs.length ? it.imgs : ['']; const hv = !!(it.video && !isPkg(it) && !phM()), d3 = has3d(it); if (d3) d3Lib(); sl.innerHTML = (d3 ? `<div class="d3s"><model-viewer src="${esc(it.model)}" alt="${esc(nm(it))}" camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="1200" rotation-per-second="26deg" interaction-prompt="none" shadow-intensity="1.2" shadow-softness="0.9" exposure="1.1" environment-image="neutral" camera-orbit="25deg 72deg 118%" min-camera-orbit="auto 15deg 45%" max-camera-orbit="auto 165deg 220%" field-of-view="30deg" loading="eager" reveal="auto"></model-viewer><span class="d3h">360° · ${lang === 'ar' ? 'حرّك القطعة بإصبعك' : 'Drag to rotate'}</span></div>` : '') + di.map(x => pic(x, itIc(it))).join('') + (hv ? `<div class="vsl">${yVid(it.video)}</div>` : ''); sl.scrollLeft = 0; const nd = di.length + (hv ? 1 : 0) + (d3 ? 1 : 0); $('#ddots').innerHTML = nd > 1 ? Array(nd).fill('<i></i>').join('') : ''; $('#wopts').classList.remove('show'); xOpen(it, o || {}); xPaint(); openOv('det'); sync(); xSync() }
     const cur = () => ({ id: it.id, w });
     /* البكج والبطاقة والصور المرقّمة (اختيار أكثر من صورة) */
     let pk = null, pw = {}, cs = new Set(), qm = {}, gq = 1;
@@ -1176,8 +1219,8 @@ const Mahr = (() => {
       return blob ? new File([blob], 'gift-' + it.id + '.png', { type: 'image/png' }) : null;
     }
     async function xGo(fn) { const r = xMsg(); if (r === false) return false; if (!r) return xNeed(); let card = null; try { card = await xCard(r) } catch (e) {} const prev = card ? URL.createObjectURL(card) : r.img; fn(r, card, prev); return true }
-    function xWa() { const r0 = xMsg(); if (r0 === false) return false; if (!r0) return xNeed(); xGo((r, card, prev) => Share.wa({ title: nm(it), img: prev, card, link: r.link, shopText: r.head + '\n' + r.body, friendText: nm(it) + ' — ' + nm(S.brand) + '\n' + r.body })); return true }
-    function xShare() { const r0 = xMsg(); if (r0 === false) return false; if (!r0) return xNeed(); xGo((r, card, prev) => Share.share({ title: nm(it), img: prev, card, link: r.link, text: nm(it) + ' — ' + nm(S.brand) + '\n' + r.body })); return true }
+    function xWa() { if (it) window.__ownCur = { id: 'item:' + it.id, name: nm(it) }; const r0 = xMsg(); if (r0 === false) return false; if (!r0) return xNeed(); xGo((r, card, prev) => Share.wa({ title: nm(it), img: prev, card, link: r.link, shopText: r.head + '\n' + r.body, friendText: nm(it) + ' — ' + nm(S.brand) + '\n' + r.body })); return true }
+    function xShare() { if (it) window.__ownCur = { id: 'item:' + it.id, name: nm(it) }; const r0 = xMsg(); if (r0 === false) return false; if (!r0) return xNeed(); xGo((r, card, prev) => Share.share({ title: nm(it), img: prev, card, link: r.link, text: nm(it) + ' — ' + nm(S.brand) + '\n' + r.body })); return true }
 
     function paint() {
       const s = browse ? null : st.sel[it.id], on = !!s;
@@ -1194,8 +1237,8 @@ const Mahr = (() => {
     function sync() { const i = idx(), n = sl.children.length; $$('#ddots i').forEach((d, k) => d.classList.toggle('on', k === i)); $('#dprev').hidden = $('#dnext').hidden = n < 2; $('#dprev').disabled = i <= 0; $('#dnext').disabled = i >= n - 1 }
     sl.addEventListener('scroll', () => requestAnimationFrame(sync), { passive: true });
     $('#dprev').onclick = () => go(-1); $('#dnext').onclick = () => go(1);
-    $('#dshare').onclick = () => { if (xShare()) return; const x0 = it, o = { w: hasW(x0) ? weightOf(cur()) : null, price: priceOf(cur()) }; sharePc(x0, o, (card, prev) => Share.share({ title: nm(x0), img: prev, card, pc: 1, link: Share.linkFor('p', x0.id) })) };
-    $('#dwa').onclick = e => { e.preventDefault(); if (xWa()) return; const x0 = it, o = { w: hasW(x0) ? weightOf(cur()) : null, price: priceOf(cur()) }; sharePc(x0, o, (card, prev) => Share.wa({ title: nm(x0), img: prev, card, pc: 1, link: Share.linkFor('p', x0.id), shopText: `${t('inq')} ${nm(x0)} — ${noGold(x0) ? nm(gtOf(x0)) : G(o.w) + ' — ' + t('karat') + ' ' + x0.karat} — ${fmt(o.price)} ₪` })) };
+    $('#dshare').onclick = () => { if (it) window.__ownCur = { id: 'item:' + it.id, name: nm(it) }; if (xShare()) return; const x0 = it, o = { w: hasW(x0) ? weightOf(cur()) : null, price: priceOf(cur()) }; sharePc(x0, o, (card, prev) => Share.share({ title: nm(x0), img: prev, card, pc: 1, link: Share.linkFor('p', x0.id) })) };
+    $('#dwa').onclick = e => { e.preventDefault(); if (it) window.__ownCur = { id: 'item:' + it.id, name: nm(it) }; if (xWa()) return; const x0 = it, o = { w: hasW(x0) ? weightOf(cur()) : null, price: priceOf(cur()) }; sharePc(x0, o, (card, prev) => Share.wa({ title: nm(x0), img: prev, card, pc: 1, link: Share.linkFor('p', x0.id), shopText: `${t('inq')} ${nm(x0)} — ${noGold(x0) ? nm(gtOf(x0)) : G(o.w) + ' — ' + t('karat') + ' ' + x0.karat} — ${fmt(o.price)} ₪` })) };
     /* لمس فراغ خارج لوحة الأوزان يغلقها */
     $('#det').addEventListener('click', e => { if (!e.target.closest('#wopts,#dw')) $('#wopts').classList.remove('show') });
     $('#dgo').onclick = () => {
@@ -1250,7 +1293,7 @@ $('#welGo').onclick = () => { LS.set('yj-wel', '1'); Mahr.open() };
 
 /* ===== التشغيل ===== */
 paintIcons(); applyTheme(); setupOnce(); renderStatic();
-if (S.welcome.enabled && !LS.get('yj-wel')) setTimeout(() => openOv('welcome'), 600);
+if (S.welcome.enabled && !LS.get('yj-wel') && !/[?&]ownpv=1/.test(location.search) && !(() => { try { return window.parent !== window && window.parent.__OWN_ADMIN } catch (e) { return false } })()) setTimeout(() => openOv('welcome'), 600); /* v47: لا إعلان دخول في معاينة لوحة المالك */
 if (S.gold && S.gold.sync && !window.__RS_EDIT) { setTimeout(goldLive, 800); setInterval(goldLive, 15 * 60e3); addEventListener('online', goldLive) }
 addEventListener('pageshow', e => { if (e.persisted) stack.slice().forEach(closeOv) });
 
@@ -1310,3 +1353,7 @@ window.__yj = {
   badge(); const lb = document.getElementById('lang'); if (lb) lb.addEventListener('click', () => setTimeout(badge, 30));
   if (on() && n.popup !== false && !window.__RS_EDIT) { const k = 'yj-nt-' + String(N(n.title) + N(n.text)).length; let seen = false; try { seen = n.once !== false && sessionStorage.getItem(k); sessionStorage.setItem(k, '1') } catch (e) {} if (!seen) { const go = () => { const w = document.getElementById('welcome'); if (w && (w.classList.contains('show') || w.classList.contains('open'))) return setTimeout(go, 400); open() }; setTimeout(go, 1000) } }
 })();
+
+/* v47 */
+
+/* v49 */
